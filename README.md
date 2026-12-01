@@ -1,6 +1,6 @@
 # Mods visuales para Mortal Kombat X (PC, Steam)
 
-Seis mods **solo visuales** para Mortal Kombat X en PC. Cada carpeta trae su propio instalador (`.exe`) y su `LEEME.md` con las instrucciones.
+Siete mods **solo visuales** para Mortal Kombat X en PC. Cada carpeta trae su propio instalador (`.exe`) y su `LEEME.md` con las instrucciones.
 
 | Carpeta | Qué hace | Instalador |
 |---|---|---|
@@ -10,8 +10,11 @@ Seis mods **solo visuales** para Mortal Kombat X en PC. Cada carpeta trae su pro
 | [`04-Liu-Kang-Tatuajes`](04-Liu-Kang-Tatuajes) | Traje clásico de Liu Kang con ropa roja y negra y tatuajes de color | `Instalar Liu Kang Tatuajes.exe` |
 | [`05-Jax-MK3-Tatuajes-y-Tenis`](05-Jax-MK3-Tatuajes-y-Tenis) | Traje MK3 de Jax con brazos humanos y tatuajes, gorro, vaqueros, reloj y cadena; con o sin tenis | `Instalar Jax MK3.exe` |
 | [`06-Liu-Kang-The-Void`](06-Liu-Kang-The-Void) | Los trajes Emperador Oscuro y Retornado de Liu Kang en negro mate | `Instalar Liu Kang The Void.exe` |
+| [`07-Liu-Kang-Traje-Azul-y-Proyectiles`](07-Liu-Kang-Traje-Azul-y-Proyectiles) | Traje por defecto nuevo de Liu Kang (playera negra, pantalón gris) y proyectiles y fuego azules en sus 3 variaciones | `Instalar Liu Kang Azul.exe` |
 
 > **Dios del Fuego y Tatuajes (Liu Kang) usan el mismo traje.** Son mods distintos, pero solo puede haber uno instalado a la vez. Si instalas uno con el otro puesto, el instalador te pregunta antes de reemplazarlo, y quitar uno no quita el otro. Liu Kang The Void usa otros trajes y puede estar instalado a la vez que cualquiera de los dos.
+>
+> **Liu Kang Azul** pone en azul el fuego y los proyectiles de las 3 variaciones de Liu Kang, y eso se ve con **todos** sus trajes, no solo con el que trae el mod.
 
 ## Cómo se instala (igual para todos)
 
@@ -75,6 +78,7 @@ Los instaladores no incluyen archivos completos del juego: solo diferencias que 
 04-Liu-Kang-Tatuajes/                   instalador + LEEME.md + imagenes/
 05-Jax-MK3-Tatuajes-y-Tenis/            instalador + LEEME.md + imagenes/
 06-Liu-Kang-The-Void/                  instalador + LEEME.md + imagenes/
+07-Liu-Kang-Traje-Azul-y-Proyectiles/   instalador + LEEME.md + imagenes/
 src/Instalador.cs                       código del instalador (igual para todos)
 src/construir.py                        script que genera los parches y compila (rutas de ejemplo)
 src/probar_todos.py                     pruebas de los instaladores con carpetas de juego falsas

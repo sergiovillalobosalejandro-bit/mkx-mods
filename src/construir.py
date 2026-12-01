@@ -66,6 +66,17 @@ MODS = [
          files={"CHAR_LiuKang_C.xxx": "Traje Emperador Oscuro",
                 "CHAR_LiuKang_E.xxx": "Traje Retornado"},
          variantes=[("1", "The Void", back("LiuKang_Void", "modificado_trajes"))]),
+    dict(slug="07-Liu-Kang-Traje-Azul-y-Proyectiles", exe="Instalar Liu Kang Azul.exe", mod="LiuKang_Azul",
+         corto="Liu Kang Azul",
+         titulo="MOD LIU KANG AZUL (traje por defecto y proyectiles azules)  -  Mortal Kombat X (PC)",
+         subtitulo="Traje por defecto nuevo, playera negra y pantalón gris, y proyectiles y fuego en azul.",
+         original=back("LiuKang_Azul", "original"),
+         files={"CHAR_LiuKang_A.xxx": "Traje por defecto de Liu Kang",
+                "Char_LiuKang_A_ScriptAssets.xxx": "Efectos de fuego del traje por defecto",
+                "TRAIT_LiuKang1_ScriptAssets.xxx": "Fuego azul de Flame Fist",
+                "TRAIT_LiuKang2_ScriptAssets.xxx": "Fuego azul de Dragon's Fire",
+                "TRAIT_LiuKang3_ScriptAssets.xxx": "Fuego azul de Dualist"},
+         variantes=[("1", "Traje y proyectiles azules", back("LiuKang_Azul", "modificado_todo"))]),
 ]
 
 

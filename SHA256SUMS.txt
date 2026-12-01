@@ -4,3 +4,4 @@ ade9767f2165415ad5112bb629d4815e57cb0454326dd9e5898d00c2c0f40b59 *03-Liu-Kang-Di
 9ccc89e6fa542b44df68175466ac112501804836c7ea7ff86606efb4a6b10de1 *04-Liu-Kang-Tatuajes/Instalar Liu Kang Tatuajes.exe
 5832c70dfe34c8f6036d7fd87d4072dad482274042bf2c2d29f2fd7d3838d35d *05-Jax-MK3-Tatuajes-y-Tenis/Instalar Jax MK3.exe
 fe4bc1216888bedbbde937d85f3584721c9f531b8f2705a8a17715a52339ff9c *06-Liu-Kang-The-Void/Instalar Liu Kang The Void.exe
+a9a2894205e6b6bdad9b6c7338e251ac778f76f94148c230058905b74f150bcc *07-Liu-Kang-Traje-Azul-y-Proyectiles/Instalar Liu Kang Azul.exe
