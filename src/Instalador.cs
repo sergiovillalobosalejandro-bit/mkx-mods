@@ -21,6 +21,8 @@ internal static class Instalador
         public string Descripcion;
         public string HashOriginal;
         public Dictionary<string, string> HashPorVariante = new Dictionary<string, string>();
+        // versiones de OTROS mods que usan este mismo archivo: huella -> nombre del otro mod
+        public Dictionary<string, string> Otros = new Dictionary<string, string>();
     }
 
     private sealed class Variante
@@ -29,11 +31,13 @@ internal static class Instalador
         public string Nombre;
     }
 
-    private enum Estado { Original, ConMod, Desconocido, NoExiste }
+    private enum Estado { Original, ConMod, OtroMod, Desconocido, NoExiste }
 
     private static List<Archivo> archivos;
     private static List<Variante> variantes;
     private static Dictionary<string, string> config;
+    private static bool interactivoGlobal;
+    private static bool reemplazar;
 
     private static int Main(string[] args)
     {
@@ -44,8 +48,10 @@ internal static class Instalador
             if (args[i] == "--juego" && i + 1 < args.Length) juego = args[++i];
             else if (args[i] == "--accion" && i + 1 < args.Length) accion = args[++i];
             else if (args[i] == "--variante" && i + 1 < args.Length) variante = args[++i];
+            else if (args[i] == "--reemplazar") reemplazar = true;
         }
         bool interactivo = accion == null;
+        interactivoGlobal = interactivo;
         int codigo = 0;
         try
         {
@@ -152,7 +158,8 @@ internal static class Instalador
             string v;
             Estado e = Revisar(juego, a, out v);
             if (e == Estado.ConMod && v == variante) continue;
-            if (e != Estado.Original && e != Estado.ConMod)
+            if (e == Estado.OtroMod) ConfirmarReemplazo(v);
+            else if (e != Estado.Original && e != Estado.ConMod)
                 throw new InvalidOperationException(a.Nombre + " no es la versión esperada (¿actualización del juego u otro mod?). No se cambió nada.");
             pendientes.Add(a);
         }
@@ -206,15 +213,35 @@ internal static class Instalador
         return 0;
     }
 
+    // Dos mods pueden usar el mismo archivo (por ejemplo, dos versiones del mismo traje). Solo uno puede estar activo.
+    private static void ConfirmarReemplazo(string otro)
+    {
+        if (reemplazar) return;
+        if (!interactivoGlobal)
+            throw new InvalidOperationException("Está instalado otro mod sobre este mismo traje (" + otro + "). Usa --reemplazar para cambiarlo. No se cambió nada.");
+        Console.WriteLine("  Ya hay otro mod sobre este mismo traje: " + otro + ".");
+        Console.Write("  Solo puede haber uno a la vez. ¿Reemplazarlo por este? (s/n): ");
+        string r = (Console.ReadLine() ?? "").Trim().ToLowerInvariant();
+        if (r != "s" && r != "si" && r != "sí")
+            throw new InvalidOperationException("Cancelado. No se cambió nada.");
+    }
+
     private static int Quitar(string juego)
     {
         string originales = CarpetaOriginales(juego);
-        int restaurados = 0, problemas = 0;
+        int restaurados = 0, problemas = 0, deOtro = 0;
         foreach (Archivo a in archivos)
         {
             string v;
             Estado e = Revisar(juego, a, out v);
             if (e == Estado.Original) continue;
+            if (e == Estado.OtroMod)
+            {
+                // este mod no está instalado: el archivo es de otro mod, que se quita con su propio instalador
+                Console.WriteLine("  Sin tocar: " + a.Nombre + " tiene otro mod (" + v + "). Quítalo con su instalador.");
+                deOtro++;
+                continue;
+            }
             if (e != Estado.ConMod)
             {
                 // un archivo distinto (por ejemplo, de una actualización) no se pisa con una copia antigua
@@ -240,7 +267,10 @@ internal static class Instalador
             Console.WriteLine("  ATENCIÓN: hay archivos que no se pudieron restaurar (revisa arriba).");
             return 2;
         }
-        Console.WriteLine(restaurados == 0 ? "  Ya estaban los originales." : "  LISTO: originales restaurados.");
+        if (restaurados == 0 && deOtro > 0)
+            Console.WriteLine("  Este mod no estaba instalado. No se cambió nada.");
+        else
+            Console.WriteLine(restaurados == 0 ? "  Ya estaban los originales." : "  LISTO: originales restaurados.");
         return 0;
     }
 
@@ -265,11 +295,14 @@ internal static class Instalador
         if (h == a.HashOriginal) return Estado.Original;
         foreach (KeyValuePair<string, string> par in a.HashPorVariante)
             if (par.Value == h) { variante = par.Key; return Estado.ConMod; }
+        string otro;
+        if (a.Otros.TryGetValue(h, out otro)) { variante = otro; return Estado.OtroMod; }
         return Estado.Desconocido;
     }
 
     private static string Texto(Estado e, string variante)
     {
+        if (e == Estado.OtroMod) return "OTRO MOD (" + variante + ")";
         if (e == Estado.ConMod)
         {
             if (variantes.Count == 1) return "CON MOD";
@@ -324,6 +357,20 @@ internal static class Instalador
                 a.HashPorVariante[p[1]] = p[3];
             }
         }
+        // opcional: versiones de otros mods que comparten archivo  (archivo|huella|nombre del otro mod)
+        Stream otros = Assembly.GetExecutingAssembly().GetManifestResourceStream("otros");
+        if (otros != null)
+            using (var lector = new StreamReader(otros, Encoding.UTF8))
+            {
+                string linea;
+                while ((linea = lector.ReadLine()) != null)
+                {
+                    string[] p = linea.Split(new[] { '|' }, 3);
+                    if (p.Length != 3) continue;
+                    Archivo a = archivos.Find(delegate (Archivo x) { return x.Nombre == p[0]; });
+                    if (a != null) a.Otros[p[1]] = p[2];
+                }
+            }
         if (variantes.Count == 0) throw new InvalidOperationException("El instalador no tiene variantes.");
     }
 

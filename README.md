@@ -1,20 +1,23 @@
 # Mods visuales para Mortal Kombat X (PC, Steam)
 
-Cuatro mods **solo visuales** para Mortal Kombat X en PC. Cada carpeta trae su propio instalador (`.exe`) y su `LEEME.md` con las instrucciones.
+Cinco mods **solo visuales** para Mortal Kombat X en PC. Cada carpeta trae su propio instalador (`.exe`) y su `LEEME.md` con las instrucciones.
 
 | Carpeta | Qué hace | Instalador |
 |---|---|---|
 | [`01-Raiden-Rayos-Rojos`](01-Raiden-Rayos-Rojos) | Rayos y efectos eléctricos de Raiden en rojo (pensado para Raiden Oscuro) | `Instalar Raiden Rayos Rojos.exe` |
 | [`02-Leatherface-The-Void`](02-Leatherface-The-Void) | Leatherface (Killer, Butcher y Pretty Lady) todo en negro mate, con motosierra y martillo | `Instalar Leatherface The Void.exe` |
-| [`03-Liu-Kang-Dios-del-Fuego-y-Tatuajes`](03-Liu-Kang-Dios-del-Fuego-y-Tatuajes) | Traje clásico de Liu Kang: versión Dios del Fuego (de MK11) o ropa roja y negra con tatuajes de color | `Instalar Liu Kang.exe` |
-| [`04-Jax-MK3-Tatuajes-y-Tenis`](04-Jax-MK3-Tatuajes-y-Tenis) | Traje MK3 de Jax con brazos humanos y tatuajes, gorro, vaqueros, reloj y cadena; con o sin tenis | `Instalar Jax MK3.exe` |
+| [`03-Liu-Kang-Dios-del-Fuego`](03-Liu-Kang-Dios-del-Fuego) | Traje clásico de Liu Kang con el aspecto de Dios del Fuego (de MK11) | `Instalar Liu Kang Dios del Fuego.exe` |
+| [`04-Liu-Kang-Tatuajes`](04-Liu-Kang-Tatuajes) | Traje clásico de Liu Kang con ropa roja y negra y tatuajes de color | `Instalar Liu Kang Tatuajes.exe` |
+| [`05-Jax-MK3-Tatuajes-y-Tenis`](05-Jax-MK3-Tatuajes-y-Tenis) | Traje MK3 de Jax con brazos humanos y tatuajes, gorro, vaqueros, reloj y cadena; con o sin tenis | `Instalar Jax MK3.exe` |
+
+> **Los dos mods de Liu Kang usan el mismo traje.** Son mods distintos, pero solo puede haber uno instalado a la vez. Si instalas uno con el otro puesto, el instalador te pregunta antes de reemplazarlo, y quitar uno no quita el otro.
 
 ## Cómo se instala (igual para todos)
 
 1. Cierra Mortal Kombat X por completo.
 2. Descarga la carpeta del mod y haz doble clic en su `.exe`.
 3. Elige una opción del menú escribiendo el número y pulsando Enter:
-   instalar (en los mods con dos versiones hay una opción por versión), quitar el mod o ver el estado.
+   instalar (en el mod de Jax, que tiene dos versiones, hay una opción por versión), quitar el mod o ver el estado.
 4. Espera el mensaje `LISTO`.
 
 El instalador busca el juego de Steam solo. Si no lo encuentra, te pide la ruta de la carpeta `MK10` (la que contiene `Asset` y `Binaries`). Si dice que no tiene permiso: clic derecho > Ejecutar como administrador.
@@ -26,6 +29,8 @@ También se puede usar sin menú, desde una consola:
 "Instalar Jax MK3.exe" --accion quitar
 "Instalar Jax MK3.exe" --accion estado
 ```
+
+Si hay otro mod sobre el mismo traje (los dos de Liu Kang), `--accion instalar` se niega salvo que añadas `--reemplazar`.
 
 (`--juego "<ruta de MK10>"` indica la carpeta del juego si no es la de Steam por defecto.)
 
@@ -47,8 +52,8 @@ Los parches se hicieron contra los archivos de la versión de Steam con fecha **
 - **Online.** No se ha comprobado que ningún mod sea seguro online. Que no cambien el combate no garantiza que no haya rechazo, desincronización o sanción. Para jugar online sin ellos, quítalos antes con la opción "Quitar el mod".
 - **Steam.** "Verificar integridad de archivos" devuelve los originales y quita los mods; puedes volver a instalarlos.
 - **Aviso de integridad.** Si el juego muestra "verifica la integridad de la caché", quita el mod o usa Steam > Verificar integridad. No intentes saltarte el aviso.
-- **Los `.exe` no están firmados.** Se compilaron con el compilador de C# que incluye Windows. Windows (SmartScreen) o un antivirus pueden mostrar una advertencia. Los hashes están en [`SHA256SUMS.txt`](SHA256SUMS.txt) y el código en [`src/Instalador.cs`](src/Instalador.cs) para que puedas revisarlo.
-- **Los mods son independientes.** Cada uno usa su propia carpeta de respaldo y se puede quitar por separado.
+- **Los `.exe` no están firmados.** Se compilaron con el compilador de C# que incluye Windows. Windows (SmartScreen) o un antivirus pueden mostrar una advertencia o incluso bloquear o eliminar el archivo. Durante las pruebas, un antivirus eliminó automáticamente un instalador mientras no tenía metadatos de programa; con ellos ya no ocurrió, pero puede pasar con otros antivirus. No desactives tu protección: revisa el código y las huellas, y si decides confiar, restaura el archivo desde la cuarentena o descárgalo de nuevo. Los hashes están en [`SHA256SUMS.txt`](SHA256SUMS.txt) y el código en [`src/Instalador.cs`](src/Instalador.cs) para que puedas revisarlo.
+- **Los mods son independientes.** Cada uno usa su propia carpeta de respaldo (los dos de Liu Kang comparten la suya, porque comparten archivo) y se puede quitar por separado.
 
 ## Qué no incluye
 
@@ -65,9 +70,11 @@ Los instaladores no incluyen archivos completos del juego: solo diferencias que 
 ```
 01-Raiden-Rayos-Rojos/                  instalador + LEEME.md
 02-Leatherface-The-Void/                instalador + LEEME.md
-03-Liu-Kang-Dios-del-Fuego-y-Tatuajes/  instalador + LEEME.md + imagenes/
-04-Jax-MK3-Tatuajes-y-Tenis/            instalador + LEEME.md + imagenes/
+03-Liu-Kang-Dios-del-Fuego/             instalador + LEEME.md + imagenes/
+04-Liu-Kang-Tatuajes/                   instalador + LEEME.md + imagenes/
+05-Jax-MK3-Tatuajes-y-Tenis/            instalador + LEEME.md + imagenes/
 src/Instalador.cs                       código del instalador (igual para todos)
 src/construir.py                        script que genera los parches y compila (rutas de ejemplo)
+src/probar_todos.py                     pruebas de los instaladores con carpetas de juego falsas
 SHA256SUMS.txt                          huellas de los instaladores
 ```

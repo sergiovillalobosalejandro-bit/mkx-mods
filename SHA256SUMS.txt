@@ -1,4 +1,5 @@
-b9e8cadaeea9a5b32f2869f80ad66a482d10b269805d8c077760ca018a16c362 *01-Raiden-Rayos-Rojos/Instalar Raiden Rayos Rojos.exe
-360d7babf3dcc2e50967b9e9c0220ba967e6028e1cdeab18eff606a48cfd3191 *02-Leatherface-The-Void/Instalar Leatherface The Void.exe
-1fe320fe6af99b32e6f3402cb96c7a602a531ec5c64287cf712868eb2dae439e *03-Liu-Kang-Dios-del-Fuego-y-Tatuajes/Instalar Liu Kang.exe
-64c3264afb72f58db1ff65b9f7fef160e17f1e57a9dff841d05aa0223691e405 *04-Jax-MK3-Tatuajes-y-Tenis/Instalar Jax MK3.exe
+f352b76d7d0b5c1786f022210a240db77ba47e7cfc5585760bdd8c2b11fa7ebe *01-Raiden-Rayos-Rojos/Instalar Raiden Rayos Rojos.exe
+d23ef1e0ae920271c825d1f36a156e6efd9fd5df0f2b3918fb461948e80c55ae *02-Leatherface-The-Void/Instalar Leatherface The Void.exe
+ade9767f2165415ad5112bb629d4815e57cb0454326dd9e5898d00c2c0f40b59 *03-Liu-Kang-Dios-del-Fuego/Instalar Liu Kang Dios del Fuego.exe
+9ccc89e6fa542b44df68175466ac112501804836c7ea7ff86606efb4a6b10de1 *04-Liu-Kang-Tatuajes/Instalar Liu Kang Tatuajes.exe
+5832c70dfe34c8f6036d7fd87d4072dad482274042bf2c2d29f2fd7d3838d35d *05-Jax-MK3-Tatuajes-y-Tenis/Instalar Jax MK3.exe

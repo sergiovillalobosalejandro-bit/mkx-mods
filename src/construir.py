@@ -37,14 +37,21 @@ MODS = [
                 "Char_LeatherFace_B_ScriptAssets.xxx": "Motosierra y martillo (Pretty Lady)",
                 "TRAIT_LeatherFace3_ScriptAssets.xxx": "Sierra de la variación Pretty Lady"},
          variantes=[("1", "The Void", back("Leatherface", "modificado"))]),
-    dict(slug="03-Liu-Kang-Dios-del-Fuego-y-Tatuajes", exe="Instalar Liu Kang.exe", mod="LiuKang",
-         titulo="MOD LIU KANG (traje clásico)  -  Mortal Kombat X (PC)",
-         subtitulo="Dos versiones del traje clásico: Dios del Fuego y la de ropa roja con tatuajes de color.",
+    dict(slug="03-Liu-Kang-Dios-del-Fuego", exe="Instalar Liu Kang Dios del Fuego.exe", mod="LiuKang",
+         corto="Liu Kang Dios del Fuego",
+         titulo="MOD LIU KANG DIOS DEL FUEGO (traje clásico)  -  Mortal Kombat X (PC)",
+         subtitulo="El traje clásico de Liu Kang con el aspecto de Dios del Fuego.",
          original=back("LiuKang", "original"),
          files={"CHAR_LiuKang_T.xxx": "Traje clásico de Liu Kang"},
-         variantes=[("1", "Dios del Fuego", back("LiuKang", "modificado")),
-                    ("2", "Ropa roja y negra con tatuajes de color", back("LiuKang", "modificado_tatuajes"))]),
-    dict(slug="04-Jax-MK3-Tatuajes-y-Tenis", exe="Instalar Jax MK3.exe", mod="Jax",
+         variantes=[("1", "Dios del Fuego", back("LiuKang", "modificado"))]),
+    dict(slug="04-Liu-Kang-Tatuajes", exe="Instalar Liu Kang Tatuajes.exe", mod="LiuKang",
+         corto="Liu Kang Tatuajes",
+         titulo="MOD LIU KANG TATUAJES (traje clásico)  -  Mortal Kombat X (PC)",
+         subtitulo="El traje clásico de Liu Kang con ropa roja y negra y tatuajes de color.",
+         original=back("LiuKang", "original"),
+         files={"CHAR_LiuKang_T.xxx": "Traje clásico de Liu Kang"},
+         variantes=[("1", "Ropa roja y negra con tatuajes de color", back("LiuKang", "modificado_tatuajes"))]),
+    dict(slug="05-Jax-MK3-Tatuajes-y-Tenis", exe="Instalar Jax MK3.exe", mod="Jax",
          titulo="MOD JAX (traje MK3)  -  Mortal Kombat X (PC)",
          subtitulo="Brazos humanos con tatuajes, gorro, vaqueros, reloj y cadena. Con o sin tenis.",
          original=back("Jax", "original"),
@@ -93,13 +100,38 @@ def build(mod):
             resources.append("/resource:%s,%s__%s.parche" % (path, vid, name))
             manifest.append("|".join([name, vid, sha(original), sha(modded), label]))
             print("  %-40s variante %s: %d tramos, parche %.2f MB" % (name, vid, len(seg), len(packed) / 1e6))
+    otros = []
+    for other in MODS:
+        if other is mod or other["mod"] != mod["mod"]:
+            continue
+        for name in mod["files"]:
+            if name in other["files"]:
+                for vid, vname, vdir in other["variantes"]:
+                    otros.append("|".join([name, sha(open(os.path.join(vdir, name), "rb").read()), other["corto"]]))
     mpath, cpath = os.path.join(work, "manifiesto.txt"), os.path.join(work, "config.txt")
     open(mpath, "w", encoding="utf-8", newline="\n").write("\n".join(manifest) + "\n")
     open(cpath, "w", encoding="utf-8", newline="\n").write("\n".join(config) + "\n")
     resources += ["/resource:%s,manifiesto" % mpath, "/resource:%s,config" % cpath]
+    if otros:
+        opath = os.path.join(work, "otros.txt")
+        open(opath, "w", encoding="utf-8", newline="\n").write("\n".join(otros) + "\n")
+        resources.append("/resource:%s,otros" % opath)
+        print("  reconoce %d versión(es) de otro mod sobre el mismo archivo" % len(otros))
     exe = os.path.join(work, mod["exe"])
+    # metadatos normales de un programa (título, producto, versión): aparecen en las propiedades del .exe
+    info = os.path.join(work, "AssemblyInfo.cs")
+    title = mod.get("corto", mod["slug"].split("-", 1)[1].replace("-", " "))
+    open(info, "w", encoding="utf-8", newline="\n").write(
+        "using System.Reflection;\n"
+        '[assembly: AssemblyTitle("Instalador - %s")]\n' % title
+        + '[assembly: AssemblyDescription("%s")]\n' % mod["subtitulo"].replace('"', "'")
+        + '[assembly: AssemblyProduct("Mods visuales para Mortal Kombat X")]\n'
+        '[assembly: AssemblyCompany("Proyecto de aficionado")]\n'
+        '[assembly: AssemblyCopyright("Sin afiliacion con los duenos de Mortal Kombat")]\n'
+        '[assembly: AssemblyVersion("1.1.0.0")]\n'
+        '[assembly: AssemblyFileVersion("1.1.0.0")]\n')
     run = subprocess.run([CSC, "/nologo", "/codepage:65001", "/target:exe", "/platform:anycpu", "/optimize+",
-                          "/out:" + exe, *resources, os.path.join(HERE, "Instalador.cs")],
+                          "/out:" + exe, *resources, os.path.join(HERE, "Instalador.cs"), info],
                          capture_output=True, text=True, errors="replace")
     print("  compiler exit", run.returncode, run.stdout.strip(), run.stderr.strip())
     assert run.returncode == 0
@@ -113,6 +145,6 @@ if __name__ == "__main__":
             continue
         print(m["slug"])
         build(m)
-    json.dump([{k: v for k, v in m.items() if k in ("slug", "exe", "mod", "files", "original")} |
+    json.dump([{k: v for k, v in m.items() if k in ("slug", "exe", "mod", "files", "original", "corto")} |
                {"variantes": [(a, b, c) for a, b, c in m["variantes"]]} for m in MODS],
               open(os.path.join(OUT, "mods.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
