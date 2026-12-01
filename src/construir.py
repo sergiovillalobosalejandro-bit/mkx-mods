@@ -58,6 +58,14 @@ MODS = [
          files={"CHAR_Jax_Y.xxx": "Traje MK3 de Jax"},
          variantes=[("1", "Sin bolsillos y con tenis (recomendada)", back("Jax", "modificado_tenis")),
                     ("2", "Con bolsillos y botas", back("Jax", "modificado"))]),
+    dict(slug="06-Liu-Kang-The-Void", exe="Instalar Liu Kang The Void.exe", mod="LiuKang_Void",
+         corto="Liu Kang The Void",
+         titulo='MOD LIU KANG "THE VOID" (Emperador Oscuro y Retornado)  -  Mortal Kombat X (PC)',
+         subtitulo="Los trajes Emperador Oscuro y Retornado de Liu Kang en negro mate.",
+         original=back("LiuKang_Void", "original"),
+         files={"CHAR_LiuKang_C.xxx": "Traje Emperador Oscuro",
+                "CHAR_LiuKang_E.xxx": "Traje Retornado"},
+         variantes=[("1", "The Void", back("LiuKang_Void", "modificado_trajes"))]),
 ]
 
 

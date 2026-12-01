@@ -1,6 +1,6 @@
 # Mods visuales para Mortal Kombat X (PC, Steam)
 
-Cinco mods **solo visuales** para Mortal Kombat X en PC. Cada carpeta trae su propio instalador (`.exe`) y su `LEEME.md` con las instrucciones.
+Seis mods **solo visuales** para Mortal Kombat X en PC. Cada carpeta trae su propio instalador (`.exe`) y su `LEEME.md` con las instrucciones.
 
 | Carpeta | Qué hace | Instalador |
 |---|---|---|
@@ -9,8 +9,9 @@ Cinco mods **solo visuales** para Mortal Kombat X en PC. Cada carpeta trae su pr
 | [`03-Liu-Kang-Dios-del-Fuego`](03-Liu-Kang-Dios-del-Fuego) | Traje clásico de Liu Kang con el aspecto de Dios del Fuego (de MK11) | `Instalar Liu Kang Dios del Fuego.exe` |
 | [`04-Liu-Kang-Tatuajes`](04-Liu-Kang-Tatuajes) | Traje clásico de Liu Kang con ropa roja y negra y tatuajes de color | `Instalar Liu Kang Tatuajes.exe` |
 | [`05-Jax-MK3-Tatuajes-y-Tenis`](05-Jax-MK3-Tatuajes-y-Tenis) | Traje MK3 de Jax con brazos humanos y tatuajes, gorro, vaqueros, reloj y cadena; con o sin tenis | `Instalar Jax MK3.exe` |
+| [`06-Liu-Kang-The-Void`](06-Liu-Kang-The-Void) | Los trajes Emperador Oscuro y Retornado de Liu Kang en negro mate | `Instalar Liu Kang The Void.exe` |
 
-> **Los dos mods de Liu Kang usan el mismo traje.** Son mods distintos, pero solo puede haber uno instalado a la vez. Si instalas uno con el otro puesto, el instalador te pregunta antes de reemplazarlo, y quitar uno no quita el otro.
+> **Dios del Fuego y Tatuajes (Liu Kang) usan el mismo traje.** Son mods distintos, pero solo puede haber uno instalado a la vez. Si instalas uno con el otro puesto, el instalador te pregunta antes de reemplazarlo, y quitar uno no quita el otro. Liu Kang The Void usa otros trajes y puede estar instalado a la vez que cualquiera de los dos.
 
 ## Cómo se instala (igual para todos)
 
@@ -30,7 +31,7 @@ También se puede usar sin menú, desde una consola:
 "Instalar Jax MK3.exe" --accion estado
 ```
 
-Si hay otro mod sobre el mismo traje (los dos de Liu Kang), `--accion instalar` se niega salvo que añadas `--reemplazar`.
+Si hay otro mod sobre el mismo traje (Dios del Fuego y Tatuajes), `--accion instalar` se niega salvo que añadas `--reemplazar`.
 
 (`--juego "<ruta de MK10>"` indica la carpeta del juego si no es la de Steam por defecto.)
 
@@ -53,7 +54,7 @@ Los parches se hicieron contra los archivos de la versión de Steam con fecha **
 - **Steam.** "Verificar integridad de archivos" devuelve los originales y quita los mods; puedes volver a instalarlos.
 - **Aviso de integridad.** Si el juego muestra "verifica la integridad de la caché", quita el mod o usa Steam > Verificar integridad. No intentes saltarte el aviso.
 - **Los `.exe` no están firmados.** Se compilaron con el compilador de C# que incluye Windows. Windows (SmartScreen) o un antivirus pueden mostrar una advertencia o incluso bloquear o eliminar el archivo. Durante las pruebas, un antivirus eliminó automáticamente un instalador mientras no tenía metadatos de programa; con ellos ya no ocurrió, pero puede pasar con otros antivirus. No desactives tu protección: revisa el código y las huellas, y si decides confiar, restaura el archivo desde la cuarentena o descárgalo de nuevo. Los hashes están en [`SHA256SUMS.txt`](SHA256SUMS.txt) y el código en [`src/Instalador.cs`](src/Instalador.cs) para que puedas revisarlo.
-- **Los mods son independientes.** Cada uno usa su propia carpeta de respaldo (los dos de Liu Kang comparten la suya, porque comparten archivo) y se puede quitar por separado.
+- **Los mods son independientes.** Cada uno usa su propia carpeta de respaldo (Dios del Fuego y Tatuajes comparten la suya, porque comparten archivo) y se puede quitar por separado.
 
 ## Qué no incluye
 
@@ -73,6 +74,7 @@ Los instaladores no incluyen archivos completos del juego: solo diferencias que 
 03-Liu-Kang-Dios-del-Fuego/             instalador + LEEME.md + imagenes/
 04-Liu-Kang-Tatuajes/                   instalador + LEEME.md + imagenes/
 05-Jax-MK3-Tatuajes-y-Tenis/            instalador + LEEME.md + imagenes/
+06-Liu-Kang-The-Void/                  instalador + LEEME.md + imagenes/
 src/Instalador.cs                       código del instalador (igual para todos)
 src/construir.py                        script que genera los parches y compila (rutas de ejemplo)
 src/probar_todos.py                     pruebas de los instaladores con carpetas de juego falsas
