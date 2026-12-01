@@ -1,0 +1,4 @@
+# archivos de trabajo
+*.tmp
+__pycache__/
+juego_falso_*/
