@@ -3,17 +3,21 @@
 Dos cosas en un solo mod:
 
 1. Un **traje nuevo** en lugar del traje por defecto de Liu Kang: playera negra, pantalón gris claro, ojos azules.
-2. **Proyectiles y fuego en azul** para sus tres variaciones: Dragon's Fire, Dualist (en ambas formas) y Flame Fist (proyectil y buff de los puños).
+2. **Proyectiles y fuego en azul, con arcos eléctricos,** para sus tres variaciones: Dragon's Fire, Dualist (en ambas formas) y Flame Fist (proyectil y buff de los puños).
 
 Probado en el juego por el autor: **los proyectiles azules gustaron mucho**; el traje, en cambio, no convenció del todo (se hizo otra versión con pantalón holgado y no la prefirió, así que este mod lleva la primera).
 
 ![Antes y después](imagenes/vista-previa.jpg)
 
+![Llamas azules con arcos eléctricos](imagenes/llamas-con-rayos.jpg)
+
+La segunda imagen muestra hojas de llama de las variaciones en azul (izquierda de cada pareja) y con los arcos eléctricos (derecha), vistas en un fondo oscuro.
+
 La imagen es una vista previa aproximada en 3D, sin la luz del juego: arriba el traje por defecto original, en medio el traje nuevo y abajo tres texturas de fuego antes (naranja) y después (azul). El pantalón se ve casi blanco por el visor; en el juego es gris claro. El pelo y los ojos de la imagen son aproximados.
 
 ## ⚠️ Los proyectiles azules afectan a TODOS los trajes de Liu Kang
 
-Los archivos de las variaciones (`TRAIT_LiuKang1`, `2` y `3`) los usan todos los trajes. Al instalar este mod, el fuego y los proyectiles de Flame Fist, Dragon's Fire y Dualist se ven azules con cualquier traje de Liu Kang (clásico, Dios del Fuego, Tatuajes, Emperador Oscuro, Retornado, etc.), no solo con el nuevo. Si solo quieres el traje, ver abajo.
+Los archivos de las variaciones (`TRAIT_LiuKang1`, `2` y `3`) los usan todos los trajes. Al instalar este mod, el fuego y los proyectiles de Flame Fist, Dragon's Fire y Dualist se ven azules y con rayos con cualquier traje de Liu Kang (clásico, Dios del Fuego, Tatuajes, Emperador Oscuro, Retornado, etc.), no solo con el nuevo. Si solo quieres el traje, ver abajo.
 
 ## Qué cambia
 
@@ -25,6 +29,10 @@ Los archivos de las variaciones (`TRAIT_LiuKang1`, `2` y `3`) los usan todos los
 - Los **brazales** no se pueden quitar, porque son la propia forma del antebrazo: se convirtieron en piel y se ven como antebrazos descubiertos, con las placas apenas marcadas.
 
 **Proyectiles y fuego:** el naranja pasa a azul (el blanco sigue blanco) en partículas, texturas de llamas, brasas y tintes de material. Incluye el centro del proyectil de Dragon's Fire y el buff de los puños de Flame Fist. Como las texturas son compartidas, también se ve azul el fuego de los impactos y el de quien se está quemando. No se tocan la sangre, los huesos de rayos X ni la distorsión de calor.
+
+**Rayos en las llamas de las tres variaciones:** dentro de las hojas de animación de las llamas azules se dibujaron arcos eléctricos blancos. Nacen dentro de la llama, tienen su tamaño, se apagan con ella y no se salen de su cuadro. Son pequeños y solo se ven mientras hay fuego. En las hojas de 1024 píxeles o más no se tocó el nivel más grande, así que un efecto muy grande en pantalla podría no mostrarlos.
+
+El fuego propio del traje por defecto (`Char_LiuKang_A_ScriptAssets`) es azul **sin** arcos. No es un aura de rayos animada sobre el cuerpo: eso no se puede hacer.
 
 ## Límites del traje
 

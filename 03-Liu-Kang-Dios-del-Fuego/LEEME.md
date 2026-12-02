@@ -1,8 +1,8 @@
 # Liu Kang "Dios del Fuego" — Mortal Kombat X (PC, Steam)
 
-Cambia el **traje clásico** de Liu Kang para que tenga el aspecto de Liu Kang Dios del Fuego de Mortal Kombat 11, con **ojos azules** y **fuego azul propio del traje**. Solo cambia el traje clásico; las demás variaciones no se tocan.
+Cambia el **traje clásico** de Liu Kang para que tenga el aspecto de Liu Kang Dios del Fuego de Mortal Kombat 11, con **ojos azules**, **fuego azul con rayos** y **rayos eléctricos pintados** en el cuerpo. Solo cambia el traje clásico; las demás variaciones no se tocan.
 
-Probado en el juego por el autor: el traje con el aspecto de Dios del Fuego. Las dos partes añadidas después, los ojos azules y el fuego azul, **todavía no tienen una confirmación detallada de cómo se ven en el juego**.
+Probado en el juego por el autor: el traje con el aspecto de Dios del Fuego. Las partes añadidas después (ojos azules, fuego azul y rayos) **todavía no tienen una confirmación detallada de cómo se ven en el juego**.
 
 ## Qué cambia
 
@@ -10,7 +10,8 @@ Probado en el juego por el autor: el traje con el aspecto de Dios del Fuego. Las
 - Pelo claro.
 - Tatuajes de dragón y nubes en líneas celestes, en los brazos, los hombros y el pecho.
 - **Ojos azules** de un azul saturado, con la misma proporción de color que el brillo de los ojos de Raiden (nada de rojo, la mitad de verde que de azul). Antes eran de un azul casi blanco.
-- **Fuego azul propio del traje clásico:** la bola de fuego base, los impactos y otras llamas de ese traje pasan de naranja a azul. No se tocan la sangre ni los efectos de rayos X.
+- **Fuego azul propio del traje clásico:** la bola de fuego base, los impactos y otras llamas de ese traje pasan de naranja a azul, y llevan **arcos eléctricos** dibujados dentro de la llama: nacen en ella, tienen su tamaño y se apagan con ella. No se tocan la sangre ni los efectos de rayos X.
+- **Rayos pintados sobre el cuerpo:** unos 70 arcos eléctricos blancos y azules sobre el pecho, los hombros y los brazos, sobre los tatuajes. No hay rayos en la cara ni en el cuello. Quedan fijos y sin brillo propio.
 
 ![Dios del Fuego (vista de las texturas, no del modelo 3D)](imagenes/dios-del-fuego.jpg)
 
@@ -20,11 +21,15 @@ La imagen muestra las texturas del traje, no el modelo 3D. En el juego se ve dis
 
 Arriba, tres texturas de fuego antes (naranja) y después (azul). Abajo, una muestra del tono de los ojos: el azul casi blanco de antes, el de ahora y el de Raiden. Es solo una muestra de color; en el juego los ojos brillan.
 
+![Dios del Fuego con rayos](imagenes/rayos.jpg)
+
+Vista previa aproximada en 3D, hecha desde el archivo construido y sin la luz del juego ni el pelo.
+
 ## Qué NO cambia
 
 - Las otras variaciones de Liu Kang, retratos, pantallas de carga y fatalities.
-- **Los proyectiles de las tres variaciones** (Flame Fist, Dragon's Fire y Dualist): sus archivos los usan todos los trajes y este mod no los toca. Para tenerlos en azul instala [Liu Kang Azul](../07-Liu-Kang-Traje-Azul-y-Proyectiles); los dos mods se pueden usar juntos.
-- **Rayos eléctricos sobre el cuerpo, como los de Raiden y Displacer.** No se pueden añadir: en Raiden son un efecto de partículas activado por sus scripts, Liu Kang no tiene uno equivalente y un mod como este no puede crear efectos nuevos.
+- **Los proyectiles de las tres variaciones** (Flame Fist, Dragon's Fire y Dualist): sus archivos los usan todos los trajes y este mod no los toca. Para tenerlos en azul y con rayos instala [Liu Kang Azul](../07-Liu-Kang-Traje-Azul-y-Proyectiles); los dos mods se pueden usar juntos.
+- **Un aura de rayos animada sobre el cuerpo, como la de Raiden y Displacer.** No se puede añadir: en Raiden es un efecto de partículas activado por sus scripts, Liu Kang no tiene uno equivalente y un mod como este no puede crear efectos nuevos. Los rayos de este mod son dibujos fijos y arcos dentro de las llamas.
 - Los ojos **no tienen luz propia** como los de Raiden: el material de ojos de Liu Kang no tiene ese parámetro. Brillan porque el color del iris es un valor alto, así que pueden verse algo distintos.
 
 ## Otro mod sobre el mismo traje

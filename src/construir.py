@@ -44,7 +44,7 @@ MODS = [
          original=back("LiuKang", "original"),
          files={"CHAR_LiuKang_T.xxx": "Traje clásico de Liu Kang",
                 "Char_LiuKang_T_ScriptAssets.xxx": "Fuego azul del traje clásico"},
-         variantes=[("1", "Dios del Fuego con ojos y fuego azules", back("LiuKang", "modificado_dios_azul"))]),
+         variantes=[("1", "Dios del Fuego con ojos azules, fuego azul y rayos", back("LiuKang", "modificado_dios_rayos"))]),
     dict(slug="04-Liu-Kang-Tatuajes", exe="Instalar Liu Kang Tatuajes.exe", mod="LiuKang",
          corto="Liu Kang Tatuajes",
          titulo="MOD LIU KANG TATUAJES (traje clásico)  -  Mortal Kombat X (PC)",
@@ -77,7 +77,7 @@ MODS = [
                 "TRAIT_LiuKang1_ScriptAssets.xxx": "Fuego azul de Flame Fist",
                 "TRAIT_LiuKang2_ScriptAssets.xxx": "Fuego azul de Dragon's Fire",
                 "TRAIT_LiuKang3_ScriptAssets.xxx": "Fuego azul de Dualist"},
-         variantes=[("1", "Traje y proyectiles azules", back("LiuKang_Azul", "modificado_todo"))]),
+         variantes=[("1", "Traje y proyectiles azules con rayos", back("LiuKang_Azul", "modificado_todo_rayos"))]),
 ]
 
 
