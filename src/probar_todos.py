@@ -7,6 +7,11 @@ mods = json.load(open(os.path.join(OUT, "mods.json"), encoding="utf-8"))
 made, failures = [], []
 
 
+def en_juego(game, name):
+    """where the installer expects that file: combat scripts (.mko) in MKScript, everything else in Asset"""
+    return os.path.join(game, "MKScript" if name.endswith(".mko") else "Asset", name)
+
+
 def check(label, ok, out=""):
     print(("   OK    " if ok else "   FALLO ") + label)
     if not ok:
@@ -27,10 +32,10 @@ for mod in mods:
     def reset():
         game = tempfile.mkdtemp(prefix="juego_falso_", dir=HERE)
         made.append(game)
-        os.makedirs(os.path.join(game, "Asset"))
-        os.makedirs(os.path.join(game, "Binaries"))
+        for part in ("Asset", "MKScript", "Binaries"):
+            os.makedirs(os.path.join(game, part))
         for n in names:
-            shutil.copy(os.path.join(mod["original"], n), os.path.join(game, "Asset", n))
+            shutil.copy(os.path.join(mod["original"], n), en_juego(game, n))
         return game
 
     def run(game, action, variant=None):
@@ -39,7 +44,7 @@ for mod in mods:
         return r.returncode, r.stdout.decode("utf-8", "replace")
 
     def same(game, where):
-        return all(filecmp.cmp(os.path.join(game, "Asset", n), os.path.join(where, n), shallow=False) for n in names)
+        return all(filecmp.cmp(en_juego(game, n), os.path.join(where, n), shallow=False) for n in names)
 
     first = list(folder)[0]
     game = reset()
@@ -64,18 +69,18 @@ for mod in mods:
     check("quitar otra vez avisa que ya están los originales", code == 0 and "Ya estaban" in out, out)
 
     game = reset()
-    victim = os.path.join(game, "Asset", names[-1])
+    victim = en_juego(game, names[-1])
     with open(victim, "r+b") as fh:
         fh.seek(1000)
         fh.write(b"otra version")
     tampered = open(victim, "rb").read()
     code, out = run(game, "instalar", first)
-    others = all(filecmp.cmp(os.path.join(game, "Asset", n), os.path.join(mod["original"], n), shallow=False) for n in names[:-1])
+    others = all(filecmp.cmp(en_juego(game, n), os.path.join(mod["original"], n), shallow=False) for n in names[:-1])
     check("con un archivo desconocido se niega y no cambia ninguno", code == 1 and others and open(victim, "rb").read() == tampered, out)
 
     game = reset()
     run(game, "instalar", first)
-    victim = os.path.join(game, "Asset", names[-1])
+    victim = en_juego(game, names[-1])
     with open(victim, "r+b") as fh:
         fh.seek(1000)
         fh.write(b"actualizacion")
@@ -90,7 +95,7 @@ for mod in mods:
     check("sin respaldo avisa en lugar de dar por hecho que quedó bien", code == 2 and "Sin respaldo" in out, out)
 
     game = reset()
-    locked = os.path.join(game, "Asset", names[-1])
+    locked = en_juego(game, names[-1])
     os.chmod(locked, 0o444)
     code, out = run(game, "instalar", first)
     os.chmod(locked, 0o666)
@@ -122,10 +127,10 @@ for a in mods:
         def fresh():
             g = tempfile.mkdtemp(prefix="juego_falso_", dir=HERE)
             made.append(g)
-            os.makedirs(os.path.join(g, "Asset"))
-            os.makedirs(os.path.join(g, "Binaries"))
+            for part in ("Asset", "MKScript", "Binaries"):
+                os.makedirs(os.path.join(g, part))
             for extra in sorted(set(a["files"]) | set(b["files"])):          # every file either mod touches
-                shutil.copy(os.path.join(a["original"], extra), os.path.join(g, "Asset", extra))
+                shutil.copy(os.path.join(a["original"], extra), en_juego(g, extra))
             return g
 
         def go(g, exe_, *extra, stdin=None):
@@ -134,7 +139,7 @@ for a in mods:
             return r.returncode, r.stdout.decode("utf-8", "replace")
 
         def is_(g, src):
-            return filecmp.cmp(os.path.join(g, "Asset", name), os.path.join(src, name), shallow=False)
+            return filecmp.cmp(en_juego(g, name), os.path.join(src, name), shallow=False)
 
         g = fresh()
         go(g, exe_a, "--accion", "instalar")

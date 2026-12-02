@@ -1,6 +1,6 @@
 # Mods visuales para Mortal Kombat X (PC, Steam)
 
-Ocho mods **solo visuales** para Mortal Kombat X en PC. Cada carpeta trae su propio instalador (`.exe`) y su `LEEME.md` con las instrucciones.
+Nueve mods **solo visuales** para Mortal Kombat X en PC. Cada carpeta trae su propio instalador (`.exe`) y su `LEEME.md` con las instrucciones.
 
 | Carpeta | Qué hace | Instalador |
 |---|---|---|
@@ -12,6 +12,7 @@ Ocho mods **solo visuales** para Mortal Kombat X en PC. Cada carpeta trae su pro
 | [`06-Liu-Kang-The-Void`](06-Liu-Kang-The-Void) | Los trajes Emperador Oscuro y Retornado de Liu Kang en negro mate | `Instalar Liu Kang The Void.exe` |
 | [`07-Liu-Kang-Traje-Azul-y-Proyectiles`](07-Liu-Kang-Traje-Azul-y-Proyectiles) | Traje por defecto nuevo de Liu Kang (playera negra, pantalón gris) y proyectiles y fuego azules, con rayos, en sus 3 variaciones | `Instalar Liu Kang Azul.exe` |
 | [`08-Shinnok-Corrupto`](08-Shinnok-Corrupto) | El cuerpo del jefe Shinnok corrupto, jugable, en lugar del traje por defecto de Shinnok; con brillo o con rojos pintados | `Instalar Shinnok Corrupto.exe` |
+| [`09-Reptile-Poderes-Rojos`](09-Reptile-Poderes-Rojos) | Ácido y escupitajo de Reptile en rojo-naranja brillante, pantalla de Basilisk roja y baba roja en intro y victoria | `Instalar Reptile Poderes Rojos.exe` |
 
 > **Dios del Fuego y Tatuajes (Liu Kang) usan el mismo traje.** Son mods distintos, pero solo puede haber uno instalado a la vez. Si instalas uno con el otro puesto, el instalador te pregunta antes de reemplazarlo, y quitar uno no quita el otro. Liu Kang The Void usa otros trajes y puede estar instalado a la vez que cualquiera de los dos.
 >
@@ -46,7 +47,7 @@ Si hay otro mod sobre el mismo traje (Dios del Fuego y Tatuajes), `--accion inst
 - **Guarda los originales** en `MK10\_Respaldo_mod_<nombre>\original`. No borres esa carpeta: es lo que permite quitar el mod.
 - **Verifica el resultado** después de escribir. Si algo falla a medias, deja los originales.
 - **Al quitar un mod no pisa archivos que no sean los del mod** (por ejemplo, tras una actualización).
-- Cambia solo archivos de `MK10\Asset`. No toca `Startup.xxx` ni ejecutables.
+- Cambia solo archivos de `MK10\Asset`, salvo el mod de Reptile, que además cambia un color en `MK10\MKScript\TRAIT_Reptile2.mko` (un guion de combate). No toca `Startup.xxx` ni ejecutables.
 
 ## Compatibilidad
 
@@ -62,7 +63,7 @@ Los parches se hicieron contra los archivos de la versión de Steam con fecha **
 
 ## Qué no incluye
 
-Fatalities, retratos, pantallas de carga y efectos globales no se tocaron salvo que el `LEEME` de cada mod diga lo contrario. Los mods cambian texturas y ajustes de materiales; el de Jax además oculta piezas del modelo (bolsillos del cinturón y un lazo de las botas) en su versión con tenis, y el de Shinnok Corrupto reemplaza el modelo 3D del traje por el del jefe.
+Fatalities, retratos, pantallas de carga y efectos globales no se tocaron salvo que el `LEEME` de cada mod diga lo contrario. Los mods cambian texturas y ajustes de materiales; el de Jax además oculta piezas del modelo (bolsillos del cinturón y un lazo de las botas) en su versión con tenis, el de Shinnok Corrupto reemplaza el modelo 3D del traje por el del jefe, y el de Reptile cambia los colores de efectos de partículas y de la pantalla de Basilisk.
 
 ## Aviso legal
 
@@ -81,6 +82,7 @@ Los instaladores no incluyen archivos completos del juego: solo diferencias que 
 06-Liu-Kang-The-Void/                  instalador + LEEME.md + imagenes/
 07-Liu-Kang-Traje-Azul-y-Proyectiles/   instalador + LEEME.md + imagenes/
 08-Shinnok-Corrupto/                    instalador + LEEME.md + imagenes/
+09-Reptile-Poderes-Rojos/               instalador + LEEME.md
 src/Instalador.cs                       código del instalador (igual para todos)
 src/construir.py                        script que genera los parches y compila (rutas de ejemplo)
 src/probar_todos.py                     pruebas de los instaladores con carpetas de juego falsas

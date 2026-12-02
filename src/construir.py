@@ -86,6 +86,17 @@ MODS = [
          files={"CHAR_Shinnok_A.xxx": "Traje por defecto de Shinnok"},
          variantes=[("1", "Con brillo en las venas, ojos y pecho (recomendada)", back("Shinnok_Corrupto", "injerto_con_brillo")),
                     ("2", "Rojos pintados, sin brillo", back("Shinnok_Corrupto", "injerto_con_rojos"))]),
+    dict(slug="09-Reptile-Poderes-Rojos", exe="Instalar Reptile Poderes Rojos.exe", mod="Reptile_Rojo",
+         corto="Reptile Poderes Rojos",
+         titulo="MOD REPTILE PODERES ROJOS  -  Mortal Kombat X (PC)",
+         subtitulo="Ácido y escupitajo rojo-naranja, pantalla Basilisk roja y baba roja en intro y victoria.",
+         original=back("Reptile_Rojo", "original"),
+         files={"Char_Reptile_H_ScriptAssets.xxx": "Poderes del traje Kraken",
+                "TRAIT_Reptile2_ScriptAssets.xxx": "Efectos de la variación Nimble",
+                "TRAIT_Reptile2.mko": "Pantalla Basilisk en rojo (Nimble)",
+                "Reptile_CharIntro_MapAssets.xxx": "Baba roja de la intro",
+                "Reptile_Victory_MapAssets.xxx": "Baba roja de la victoria"},
+         variantes=[("1", "Poderes y baba en rojo", back("Reptile_Rojo", "modificado"))]),
 ]
 
 

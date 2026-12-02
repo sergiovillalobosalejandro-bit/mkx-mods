@@ -283,7 +283,9 @@ internal static class Instalador
 
     private static string RutaJuego(string juego, Archivo a)
     {
-        return Path.Combine(juego, "Asset", a.Nombre);
+        // casi todo está en Asset; los guiones de combate (.mko) están en MKScript
+        string carpeta = a.Nombre.EndsWith(".mko", StringComparison.OrdinalIgnoreCase) ? "MKScript" : "Asset";
+        return Path.Combine(juego, carpeta, a.Nombre);
     }
 
     private static Estado Revisar(string juego, Archivo a, out string variante)
