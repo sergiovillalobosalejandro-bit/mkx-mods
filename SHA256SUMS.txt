@@ -5,3 +5,4 @@ d4475457bd80e25abca08e042025701781c40d5e7ce26bb50159a0e7b9e394d0 *04-Liu-Kang-Ta
 5832c70dfe34c8f6036d7fd87d4072dad482274042bf2c2d29f2fd7d3838d35d *05-Jax-MK3-Tatuajes-y-Tenis/Instalar Jax MK3.exe
 fe4bc1216888bedbbde937d85f3584721c9f531b8f2705a8a17715a52339ff9c *06-Liu-Kang-The-Void/Instalar Liu Kang The Void.exe
 16b8ccbcfc0d4cd9a4efb2e7aca4574d0a85dbc98786a174405f1107f831f5bb *07-Liu-Kang-Traje-Azul-y-Proyectiles/Instalar Liu Kang Azul.exe
+498ae2e191e1323751409bb57cd94d86b3270e4317eaed00e707f08c19e9be4f *08-Shinnok-Corrupto/Instalar Shinnok Corrupto.exe

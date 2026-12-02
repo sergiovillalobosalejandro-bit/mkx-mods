@@ -14,7 +14,10 @@ def check(label, ok, out=""):
         print(out)
 
 
+ONLY = sys.argv[1:]  # optional: slugs to test (default: all)
 for mod in mods:
+    if ONLY and mod["slug"] not in ONLY:
+        continue
     exe = os.path.join(OUT, mod["slug"], mod["exe"])
     names = list(mod["files"])
     folder = {v[0]: v[2] for v in mod["variantes"]}
@@ -108,7 +111,7 @@ for mod in mods:
 # two different mods on the same file: only one at a time, never replaced silently
 for a in mods:
     for b in mods:
-        if a is b or a["mod"] != b["mod"]:
+        if a is b or a["mod"] != b["mod"] or (ONLY and a["slug"] not in ONLY):
             continue
         print("%s  <->  %s (mismo archivo)" % (a["slug"], b["slug"]))
         exe_a, exe_b = (os.path.join(OUT, m["slug"], m["exe"]) for m in (a, b))

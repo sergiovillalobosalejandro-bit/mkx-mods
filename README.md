@@ -1,6 +1,6 @@
 # Mods visuales para Mortal Kombat X (PC, Steam)
 
-Siete mods **solo visuales** para Mortal Kombat X en PC. Cada carpeta trae su propio instalador (`.exe`) y su `LEEME.md` con las instrucciones.
+Ocho mods **solo visuales** para Mortal Kombat X en PC. Cada carpeta trae su propio instalador (`.exe`) y su `LEEME.md` con las instrucciones.
 
 | Carpeta | Qué hace | Instalador |
 |---|---|---|
@@ -11,6 +11,7 @@ Siete mods **solo visuales** para Mortal Kombat X en PC. Cada carpeta trae su pr
 | [`05-Jax-MK3-Tatuajes-y-Tenis`](05-Jax-MK3-Tatuajes-y-Tenis) | Traje MK3 de Jax con brazos humanos y tatuajes, gorro, vaqueros, reloj y cadena; con o sin tenis | `Instalar Jax MK3.exe` |
 | [`06-Liu-Kang-The-Void`](06-Liu-Kang-The-Void) | Los trajes Emperador Oscuro y Retornado de Liu Kang en negro mate | `Instalar Liu Kang The Void.exe` |
 | [`07-Liu-Kang-Traje-Azul-y-Proyectiles`](07-Liu-Kang-Traje-Azul-y-Proyectiles) | Traje por defecto nuevo de Liu Kang (playera negra, pantalón gris) y proyectiles y fuego azules, con rayos, en sus 3 variaciones | `Instalar Liu Kang Azul.exe` |
+| [`08-Shinnok-Corrupto`](08-Shinnok-Corrupto) | El cuerpo del jefe Shinnok corrupto, jugable, en lugar del traje por defecto de Shinnok; con brillo o con rojos pintados | `Instalar Shinnok Corrupto.exe` |
 
 > **Dios del Fuego y Tatuajes (Liu Kang) usan el mismo traje.** Son mods distintos, pero solo puede haber uno instalado a la vez. Si instalas uno con el otro puesto, el instalador te pregunta antes de reemplazarlo, y quitar uno no quita el otro. Liu Kang The Void usa otros trajes y puede estar instalado a la vez que cualquiera de los dos.
 >
@@ -61,13 +62,13 @@ Los parches se hicieron contra los archivos de la versión de Steam con fecha **
 
 ## Qué no incluye
 
-Fatalities, retratos, pantallas de carga y efectos globales no se tocaron salvo que el `LEEME` de cada mod diga lo contrario. Los mods cambian texturas y ajustes de materiales; el de Jax además oculta piezas del modelo (bolsillos del cinturón y un lazo de las botas) en su versión con tenis.
+Fatalities, retratos, pantallas de carga y efectos globales no se tocaron salvo que el `LEEME` de cada mod diga lo contrario. Los mods cambian texturas y ajustes de materiales; el de Jax además oculta piezas del modelo (bolsillos del cinturón y un lazo de las botas) en su versión con tenis, y el de Shinnok Corrupto reemplaza el modelo 3D del traje por el del jefe.
 
 ## Aviso legal
 
 Proyecto de aficionado para uso personal. No está afiliado, patrocinado ni respaldado por Warner Bros. Games ni por NetherRealm Studios. Mortal Kombat y sus personajes son marcas de sus propietarios.
 
-Los instaladores no incluyen archivos completos del juego: solo diferencias que se aplican sobre tu propia copia, y no funcionan sin ella. Aun así, esas diferencias son datos derivados de los archivos del juego. El mod de Liu Kang usa además imágenes tomadas de una copia propia de Mortal Kombat 11. Úsalos solo con tu propia copia legítima del juego. Si eres titular de derechos y quieres que se retire algo, abre un *issue* y se retirará.
+Los instaladores no incluyen archivos completos del juego: solo diferencias que se aplican sobre tu propia copia, y no funcionan sin ella. Aun así, esas diferencias son datos derivados de los archivos del juego. El mod de Liu Kang usa además imágenes tomadas de una copia propia de Mortal Kombat 11, y el de Shinnok Corrupto lleva el modelo y las texturas del jefe del propio juego. Úsalos solo con tu propia copia legítima del juego. Si eres titular de derechos y quieres que se retire algo, abre un *issue* y se retirará.
 
 ## Contenido del repositorio
 
@@ -79,6 +80,7 @@ Los instaladores no incluyen archivos completos del juego: solo diferencias que 
 05-Jax-MK3-Tatuajes-y-Tenis/            instalador + LEEME.md + imagenes/
 06-Liu-Kang-The-Void/                  instalador + LEEME.md + imagenes/
 07-Liu-Kang-Traje-Azul-y-Proyectiles/   instalador + LEEME.md + imagenes/
+08-Shinnok-Corrupto/                    instalador + LEEME.md + imagenes/
 src/Instalador.cs                       código del instalador (igual para todos)
 src/construir.py                        script que genera los parches y compila (rutas de ejemplo)
 src/probar_todos.py                     pruebas de los instaladores con carpetas de juego falsas

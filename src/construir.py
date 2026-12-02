@@ -78,6 +78,14 @@ MODS = [
                 "TRAIT_LiuKang2_ScriptAssets.xxx": "Fuego azul de Dragon's Fire",
                 "TRAIT_LiuKang3_ScriptAssets.xxx": "Fuego azul de Dualist"},
          variantes=[("1", "Traje y proyectiles azules con rayos", back("LiuKang_Azul", "modificado_todo_rayos"))]),
+    dict(slug="08-Shinnok-Corrupto", exe="Instalar Shinnok Corrupto.exe", mod="Shinnok_Corrupto",
+         corto="Shinnok Corrupto",
+         titulo="MOD SHINNOK CORRUPTO (en lugar del traje por defecto)  -  Mortal Kombat X (PC)",
+         subtitulo="El cuerpo del jefe Shinnok corrupto, jugable, en lugar del traje por defecto de Shinnok.",
+         original=back("Shinnok_Corrupto", "original"),
+         files={"CHAR_Shinnok_A.xxx": "Traje por defecto de Shinnok"},
+         variantes=[("1", "Con brillo en las venas, ojos y pecho (recomendada)", back("Shinnok_Corrupto", "injerto_con_brillo")),
+                    ("2", "Rojos pintados, sin brillo", back("Shinnok_Corrupto", "injerto_con_rojos"))]),
 ]
 
 
