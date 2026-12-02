@@ -1,49 +1,63 @@
 # Liu Kang "Dios del Fuego" — Mortal Kombat X (PC, Steam)
 
-Cambia el **traje clásico** de Liu Kang para que tenga el aspecto de Liu Kang Dios del Fuego de Mortal Kombat 11. Solo cambia texturas del traje clásico; las demás variaciones no se tocan. Probado en el juego por el autor.
+Cambia el **traje clásico** de Liu Kang para que tenga el aspecto de Liu Kang Dios del Fuego de Mortal Kombat 11, con **ojos azules** y **fuego azul propio del traje**. Solo cambia el traje clásico; las demás variaciones no se tocan.
+
+Probado en el juego por el autor: el traje con el aspecto de Dios del Fuego. Las dos partes añadidas después, los ojos azules y el fuego azul, **todavía no tienen una confirmación detallada de cómo se ven en el juego**.
 
 ## Qué cambia
 
 - Ropa azul con escamas y cinta dorada con laurel.
 - Pelo claro.
 - Tatuajes de dragón y nubes en líneas celestes, en los brazos, los hombros y el pecho.
+- **Ojos azules** de un azul saturado, con la misma proporción de color que el brillo de los ojos de Raiden (nada de rojo, la mitad de verde que de azul). Antes eran de un azul casi blanco.
+- **Fuego azul propio del traje clásico:** la bola de fuego base, los impactos y otras llamas de ese traje pasan de naranja a azul. No se tocan la sangre ni los efectos de rayos X.
 
 ![Dios del Fuego (vista de las texturas, no del modelo 3D)](imagenes/dios-del-fuego.jpg)
 
 La imagen muestra las texturas del traje, no el modelo 3D. En el juego se ve distinto, sobre todo la iluminación.
 
+![Fuego del traje clásico y color de los ojos](imagenes/fuego-azul.jpg)
+
+Arriba, tres texturas de fuego antes (naranja) y después (azul). Abajo, una muestra del tono de los ojos: el azul casi blanco de antes, el de ahora y el de Raiden. Es solo una muestra de color; en el juego los ojos brillan.
+
 ## Qué NO cambia
 
-Las otras variaciones de Liu Kang, retratos, pantallas de carga, fatalities y efectos de fuego. Solo se editan texturas, no movimientos ni daño.
+- Las otras variaciones de Liu Kang, retratos, pantallas de carga y fatalities.
+- **Los proyectiles de las tres variaciones** (Flame Fist, Dragon's Fire y Dualist): sus archivos los usan todos los trajes y este mod no los toca. Para tenerlos en azul instala [Liu Kang Azul](../07-Liu-Kang-Traje-Azul-y-Proyectiles); los dos mods se pueden usar juntos.
+- **Rayos eléctricos sobre el cuerpo, como los de Raiden y Displacer.** No se pueden añadir: en Raiden son un efecto de partículas activado por sus scripts, Liu Kang no tiene uno equivalente y un mod como este no puede crear efectos nuevos.
+- Los ojos **no tienen luz propia** como los de Raiden: el material de ojos de Liu Kang no tiene ese parámetro. Brillan porque el color del iris es un valor alto, así que pueden verse algo distintos.
 
 ## Otro mod sobre el mismo traje
 
-Este mod y [Liu Kang Tatuajes](../04-Liu-Kang-Tatuajes) son **mods distintos que modifican el mismo traje** (el mismo archivo). Solo puede estar activo uno a la vez.
+Este mod y [Liu Kang Tatuajes](../04-Liu-Kang-Tatuajes) son **mods distintos que modifican el mismo traje** (`CHAR_LiuKang_T.xxx`). Solo puede estar activo uno a la vez.
 
 Si el otro está instalado, este instalador lo detecta y te pregunta si quieres reemplazarlo (`s` para reemplazar, `n` para cancelar). Nunca lo reemplaza sin preguntar. Quitar este mod no quita el otro: cada uno se quita con su propio instalador.
+
+El fuego azul (`Char_LiuKang_T_ScriptAssets.xxx`) es solo de este mod. Si luego instalas Tatuajes sobre este mod, ese archivo se queda en azul; para devolverlo al original, quita este mod con su instalador.
 
 ## Cómo instalar
 
 1. Cierra Mortal Kombat X por completo.
 2. Haz doble clic en `Instalar Liu Kang Dios del Fuego.exe`.
-3. Escribe `1` y pulsa Enter (si hay otro mod de Liu Kang instalado, contesta `s` a la pregunta).
+3. Escribe `1` y pulsa Enter (si hay otro mod de Liu Kang instalado en ese traje, contesta `s` a la pregunta).
 4. Espera `LISTO: mod instalado y verificado`. Escribe `0` para salir.
 
 ## Cómo quitarlo
 
-Cierra el juego, abre el instalador, escribe `2` y pulsa Enter. La opción `3` muestra si el archivo está `original`, `CON MOD` u `OTRO MOD (...)`.
+Cierra el juego, abre el instalador, escribe `2` y pulsa Enter. La opción `3` muestra cada archivo como `original`, `CON MOD` u `OTRO MOD (...)`.
 
 Desde una consola: `"Instalar Liu Kang Dios del Fuego.exe" --accion instalar --reemplazar` (sin `--reemplazar` se niega si hay otro mod).
 
-## Archivo que modifica (1, en `MK10\Asset`)
+## Archivos que modifica (2, en `MK10\Asset`)
 
 ```
-CHAR_LiuKang_T.xxx    traje clásico de Liu Kang
+CHAR_LiuKang_T.xxx                  traje clásico de Liu Kang
+Char_LiuKang_T_ScriptAssets.xxx     fuego propio del traje clásico
 ```
 
 ## Protecciones
 
-El instalador comprueba el archivo (SHA-256) antes de cambiarlo, guarda el original en `MK10\_Respaldo_mod_LiuKang\original` (no la borres; la comparten los dos mods de Liu Kang) y verifica el resultado. Más detalle en el [README general](../README.md).
+El instalador comprueba cada archivo (SHA-256) antes de cambiarlo, guarda los originales en `MK10\_Respaldo_mod_LiuKang\original` (no la borres; la comparten los dos mods del traje clásico) y verifica el resultado. Más detalle en el [README general](../README.md).
 
 ## Aviso sobre las imágenes de Mortal Kombat 11
 

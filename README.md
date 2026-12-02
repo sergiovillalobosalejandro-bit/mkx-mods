@@ -6,7 +6,7 @@ Siete mods **solo visuales** para Mortal Kombat X en PC. Cada carpeta trae su pr
 |---|---|---|
 | [`01-Raiden-Rayos-Rojos`](01-Raiden-Rayos-Rojos) | Rayos y efectos eléctricos de Raiden en rojo (pensado para Raiden Oscuro) | `Instalar Raiden Rayos Rojos.exe` |
 | [`02-Leatherface-The-Void`](02-Leatherface-The-Void) | Leatherface (Killer, Butcher y Pretty Lady) todo en negro mate, con motosierra y martillo | `Instalar Leatherface The Void.exe` |
-| [`03-Liu-Kang-Dios-del-Fuego`](03-Liu-Kang-Dios-del-Fuego) | Traje clásico de Liu Kang con el aspecto de Dios del Fuego (de MK11) | `Instalar Liu Kang Dios del Fuego.exe` |
+| [`03-Liu-Kang-Dios-del-Fuego`](03-Liu-Kang-Dios-del-Fuego) | Traje clásico de Liu Kang con el aspecto de Dios del Fuego (de MK11), ojos azules y fuego azul propio | `Instalar Liu Kang Dios del Fuego.exe` |
 | [`04-Liu-Kang-Tatuajes`](04-Liu-Kang-Tatuajes) | Traje clásico de Liu Kang con ropa roja y negra y tatuajes de color | `Instalar Liu Kang Tatuajes.exe` |
 | [`05-Jax-MK3-Tatuajes-y-Tenis`](05-Jax-MK3-Tatuajes-y-Tenis) | Traje MK3 de Jax con brazos humanos y tatuajes, gorro, vaqueros, reloj y cadena; con o sin tenis | `Instalar Jax MK3.exe` |
 | [`06-Liu-Kang-The-Void`](06-Liu-Kang-The-Void) | Los trajes Emperador Oscuro y Retornado de Liu Kang en negro mate | `Instalar Liu Kang The Void.exe` |

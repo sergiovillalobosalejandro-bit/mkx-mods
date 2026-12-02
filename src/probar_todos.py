@@ -121,7 +121,8 @@ for a in mods:
             made.append(g)
             os.makedirs(os.path.join(g, "Asset"))
             os.makedirs(os.path.join(g, "Binaries"))
-            shutil.copy(os.path.join(a["original"], name), os.path.join(g, "Asset", name))
+            for extra in sorted(set(a["files"]) | set(b["files"])):          # every file either mod touches
+                shutil.copy(os.path.join(a["original"], extra), os.path.join(g, "Asset", extra))
             return g
 
         def go(g, exe_, *extra, stdin=None):
@@ -141,7 +142,8 @@ for a in mods:
         code, out = go(g, exe_a, "--accion", "estado")
         check("el estado reconoce al otro mod", "OTRO MOD" in out and b["corto"] in out, out)
         code, out = go(g, exe_a, "--accion", "quitar")
-        check("quitar un mod no quita al otro", code == 0 and "no estaba instalado" in out and is_(g, file_b), out)
+        # the shared suit stays with the other mod; a file only this mod owns (its own fire) may be restored
+        check("quitar un mod no quita al otro", code == 0 and is_(g, file_b), out)
         code, out = go(g, exe_b, "--accion", "quitar")
         check("el otro mod se quita con su propio instalador", code == 0 and is_(g, a["original"]), out)
         g = fresh()

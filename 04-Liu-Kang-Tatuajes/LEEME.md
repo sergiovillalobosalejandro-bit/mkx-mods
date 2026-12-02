@@ -21,6 +21,8 @@ Este mod y [Liu Kang Dios del Fuego](../03-Liu-Kang-Dios-del-Fuego) son **mods d
 
 Si el otro está instalado, este instalador lo detecta y te pregunta si quieres reemplazarlo (`s` para reemplazar, `n` para cancelar). Nunca lo reemplaza sin preguntar. Quitar este mod no quita el otro: cada uno se quita con su propio instalador.
 
+Dios del Fuego lleva además un archivo de fuego azul (`Char_LiuKang_T_ScriptAssets.xxx`) que este mod no toca: si pasas de Dios del Fuego a este mod, ese fuego se queda en azul hasta que quites Dios del Fuego con su instalador.
+
 ## Cómo instalar
 
 1. Cierra Mortal Kombat X por completo.
