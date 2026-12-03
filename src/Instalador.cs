@@ -150,6 +150,7 @@ internal static class Instalador
     {
         string originales = CarpetaOriginales(juego);
         var pendientes = new List<Archivo>();
+        bool confirmado = false;   // se pregunta una sola vez aunque el otro mod ocupe varios archivos
 
         // 1) comprobar todo antes de cambiar nada
         foreach (Archivo a in archivos)
@@ -158,7 +159,11 @@ internal static class Instalador
             string v;
             Estado e = Revisar(juego, a, out v);
             if (e == Estado.ConMod && v == variante) continue;
-            if (e == Estado.OtroMod) ConfirmarReemplazo(v);
+            if (e == Estado.OtroMod)
+            {
+                if (!confirmado) ConfirmarReemplazo(v);
+                confirmado = true;
+            }
             else if (e != Estado.Original && e != Estado.ConMod)
                 throw new InvalidOperationException(a.Nombre + " no es la versión esperada (¿actualización del juego u otro mod?). No se cambió nada.");
             pendientes.Add(a);
@@ -230,11 +235,25 @@ internal static class Instalador
     {
         string originales = CarpetaOriginales(juego);
         int restaurados = 0, problemas = 0, deOtro = 0;
+        string otroPuesto = null;   // nombre de otro mod que esta puesto sobre alguno de estos archivos
+        foreach (Archivo a in archivos)
+        {
+            string v;
+            if (Revisar(juego, a, out v) == Estado.OtroMod) otroPuesto = v;
+        }
         foreach (Archivo a in archivos)
         {
             string v;
             Estado e = Revisar(juego, a, out v);
             if (e == Estado.Original) continue;
+            string duenno;
+            // un archivo identico en los dos mods (por ejemplo, las armas) se queda mientras el otro este puesto
+            if (e == Estado.ConMod && otroPuesto != null && a.Otros.TryGetValue(a.HashPorVariante[v], out duenno) && duenno == otroPuesto)
+            {
+                Console.WriteLine("  Sin tocar: " + a.Nombre + " lo usa tambien " + otroPuesto + ", que está puesto.");
+                deOtro++;
+                continue;
+            }
             if (e == Estado.OtroMod)
             {
                 // este mod no está instalado: el archivo es de otro mod, que se quita con su propio instalador

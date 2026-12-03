@@ -26,6 +26,7 @@ MODS = [
                 "TRAIT_Raiden3_ScriptAssets.xxx": "Efectos de las variaciones (3)"},
          variantes=[("1", "Rayos rojos", back("Raiden", "modificado"))]),
     dict(slug="02-Leatherface-The-Void", exe="Instalar Leatherface The Void.exe", mod="Leatherface",
+         corto="Leatherface negro mate",
          titulo='MOD LEATHERFACE "THE VOID"  -  Mortal Kombat X (PC)',
          subtitulo="Killer, Butcher y Pretty Lady en negro, con motosierra y martillo.",
          original=back("Leatherface", "original"),
@@ -97,6 +98,20 @@ MODS = [
                 "Reptile_CharIntro_MapAssets.xxx": "Baba roja de la intro",
                 "Reptile_Victory_MapAssets.xxx": "Baba roja de la victoria"},
          variantes=[("1", "Poderes y baba en rojo", back("Reptile_Rojo", "modificado"))]),
+    # comparte los 7 archivos con el mod 02: las armas son las mismas, los trajes llevan el modelo nuevo
+    dict(slug="10-Leatherface-The-Void-3D", exe="Instalar Leatherface The Void 3D.exe", mod="Leatherface",
+         corto="Leatherface The Void 3D",
+         titulo='MOD LEATHERFACE "THE VOID" 3D  -  Mortal Kombat X (PC)',
+         subtitulo="Modelo nuevo con abrigo largo en los tres trajes, motosierra y martillo negros.",
+         original=back("Leatherface", "original"),
+         files={"CHAR_LeatherFace_A.xxx": "Traje Killer",
+                "CHAR_LeatherFace_C.xxx": "Traje Butcher",
+                "Char_LeatherFace_A_ScriptAssets.xxx": "Motosierra y martillo (Killer)",
+                "Char_LeatherFace_C_ScriptAssets.xxx": "Motosierra y martillo (Butcher)",
+                "CHAR_LeatherFace_B.xxx": "Traje Pretty Lady",
+                "Char_LeatherFace_B_ScriptAssets.xxx": "Motosierra y martillo (Pretty Lady)",
+                "TRAIT_LeatherFace3_ScriptAssets.xxx": "Sierra de la variación Pretty Lady"},
+         variantes=[("1", "The Void con modelo 3D", back("Leatherface", "modificado_modelo3d"))]),
 ]
 
 

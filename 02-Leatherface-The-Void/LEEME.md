@@ -18,6 +18,10 @@ Leatherface completamente en negro mate, con motosierra y martillo.
 
 El escenario ilumina a los personajes, así que puede verse algo de detalle o de brillo: no siempre se verá como una silueta completamente plana.
 
+## Hay otra versión con modelo 3D
+
+El [mod 10](../10-Leatherface-The-Void-3D) usa los mismos archivos con un modelo nuevo. Solo puede haber uno instalado: al instalar uno sobre el otro, el instalador te pregunta antes de reemplazarlo.
+
 ## Cómo instalar
 
 1. Cierra Mortal Kombat X por completo.

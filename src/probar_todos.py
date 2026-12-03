@@ -151,9 +151,12 @@ for a in mods:
         check("el estado reconoce al otro mod", "OTRO MOD" in out and b["corto"] in out, out)
         code, out = go(g, exe_a, "--accion", "quitar")
         # the shared suit stays with the other mod; a file only this mod owns (its own fire) may be restored
-        check("quitar un mod no quita al otro", code == 0 and is_(g, file_b), out)
+        shared = [n for n in b["files"] if n in a["files"]]
+        check("quitar un mod no quita al otro", code == 0 and is_(g, file_b) and
+              all(filecmp.cmp(en_juego(g, n), os.path.join(file_b, n), shallow=False) for n in shared), out)
         code, out = go(g, exe_b, "--accion", "quitar")
-        check("el otro mod se quita con su propio instalador", code == 0 and is_(g, a["original"]), out)
+        check("el otro mod se quita con su propio instalador", code == 0 and is_(g, a["original"]) and
+              all(filecmp.cmp(en_juego(g, n), os.path.join(b["original"], n), shallow=False) for n in b["files"]), out)
         g = fresh()
         go(g, exe_a, "--accion", "instalar")
         code, out = go(g, exe_b, stdin=b"1\r\nn\r\n0\r\n")
