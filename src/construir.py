@@ -112,6 +112,14 @@ MODS = [
                 "Char_LeatherFace_B_ScriptAssets.xxx": "Motosierra y martillo (Pretty Lady)",
                 "TRAIT_LeatherFace3_ScriptAssets.xxx": "Sierra de la variación Pretty Lady"},
          variantes=[("1", "The Void con modelo 3D", back("Leatherface", "modificado_modelo3d"))]),
+    # pintado desde cero sobre las hojas de MKX; no lleva nada de otros juegos
+    dict(slug="11-Kung-Lao-Repintado", exe="Instalar Kung Lao Repintado.exe", mod="KungLao_Inspirado",
+         corto="Kung Lao Repintado",
+         titulo="MOD KUNG LAO REPINTADO (traje Retornado)  -  Mortal Kombat X (PC)",
+         subtitulo="El traje Retornado de Kung Lao en azul oscuro, oro y turquesa, con ojos turquesa.",
+         original=back("KungLao_Inspirado", "original"),
+         files={"CHAR_KungLao_C.xxx": "Traje Retornado de Kung Lao"},
+         variantes=[("1", "Kung Lao repintado", back("KungLao_Inspirado", "modificado"))]),
 ]
 
 

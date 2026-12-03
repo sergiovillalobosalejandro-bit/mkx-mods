@@ -8,3 +8,4 @@ fe4bc1216888bedbbde937d85f3584721c9f531b8f2705a8a17715a52339ff9c *06-Liu-Kang-Th
 498ae2e191e1323751409bb57cd94d86b3270e4317eaed00e707f08c19e9be4f *08-Shinnok-Corrupto/Instalar Shinnok Corrupto.exe
 8b340bba3002334c8a7cacdacc9e90f8415423effa6e96cd271a56171323b787 *09-Reptile-Poderes-Rojos/Instalar Reptile Poderes Rojos.exe
 689e9f9c83480b90346cbedf2e706904167c1567f816c203501ee0e99c35ef32 *10-Leatherface-The-Void-3D/Instalar Leatherface The Void 3D.exe
+717517ea0f9d669da037ca441a81bd9c6e529b504f727f30593b53399cd7b2aa *11-Kung-Lao-Repintado/Instalar Kung Lao Repintado.exe

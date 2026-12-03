@@ -1,6 +1,6 @@
 # Mods visuales para Mortal Kombat X (PC, Steam)
 
-Diez mods **solo visuales** para Mortal Kombat X en PC. Cada carpeta trae su propio instalador (`.exe`) y su `LEEME.md` con las instrucciones.
+Once mods **solo visuales** para Mortal Kombat X en PC. Cada carpeta trae su propio instalador (`.exe`) y su `LEEME.md` con las instrucciones.
 
 | Carpeta | Qué hace | Instalador |
 |---|---|---|
@@ -14,12 +14,17 @@ Diez mods **solo visuales** para Mortal Kombat X en PC. Cada carpeta trae su pro
 | [`08-Shinnok-Corrupto`](08-Shinnok-Corrupto) | El cuerpo del jefe Shinnok corrupto, jugable, en lugar del traje por defecto de Shinnok; con brillo o con rojos pintados | `Instalar Shinnok Corrupto.exe` |
 | [`09-Reptile-Poderes-Rojos`](09-Reptile-Poderes-Rojos) | Ácido y escupitajo de Reptile en rojo-naranja brillante, pantalla de Basilisk roja y baba roja en intro y victoria | `Instalar Reptile Poderes Rojos.exe` |
 | [`10-Leatherface-The-Void-3D`](10-Leatherface-The-Void-3D) | Los tres trajes de Leatherface con un modelo nuevo de The Void (abrigo largo, cara negra), con motosierra y martillo negros | `Instalar Leatherface The Void 3D.exe` |
+| [`11-Kung-Lao-Repintado`](11-Kung-Lao-Repintado) | El traje Retornado de Kung Lao repintado en azul oscuro, oro y turquesa, inspirado en «Justo a tiempo» de MK11 y pintado desde cero | `Instalar Kung Lao Repintado.exe` |
 
 > **Dios del Fuego y Tatuajes (Liu Kang) usan el mismo traje.** Son mods distintos, pero solo puede haber uno instalado a la vez. Si instalas uno con el otro puesto, el instalador te pregunta antes de reemplazarlo, y quitar uno no quita el otro. Liu Kang The Void usa otros trajes y puede estar instalado a la vez que cualquiera de los dos.
 >
 > **Los mods 02 y 10 (Leatherface) usan los mismos archivos.** Solo puede haber uno a la vez, con las mismas reglas.
 >
 > **Liu Kang Azul** pone en azul, y con arcos eléctricos, el fuego y los proyectiles de las 3 variaciones de Liu Kang, y eso se ve con **todos** sus trajes, no solo con el que trae el mod.
+
+## ¿Y el Kung Lao «Justo a tiempo» original?
+
+No está aquí a propósito. Esa versión llevaba el modelo y las texturas extraídos de Mortal Kombat 11, que pertenecen a sus dueños: es material de otro juego que también se vende y no hay permiso para repartirlo. El mod 11 es una versión **inspirada** en ese aspecto, pintada desde cero sobre el Kung Lao de MKX, sin archivos, modelos ni texturas de MK11. Se parece menos (no tiene el abrigo largo ni la forma del original).
 
 ## Cómo se instala (igual para todos)
 
@@ -87,6 +92,7 @@ Los instaladores no incluyen archivos completos del juego: solo diferencias que 
 08-Shinnok-Corrupto/                    instalador + LEEME.md + imagenes/
 09-Reptile-Poderes-Rojos/               instalador + LEEME.md
 10-Leatherface-The-Void-3D/             instalador + LEEME.md + imagenes/
+11-Kung-Lao-Repintado/                  instalador + LEEME.md + imagenes/
 src/Instalador.cs                       código del instalador (igual para todos)
 src/construir.py                        script que genera los parches y compila (rutas de ejemplo)
 src/probar_todos.py                     pruebas de los instaladores con carpetas de juego falsas
