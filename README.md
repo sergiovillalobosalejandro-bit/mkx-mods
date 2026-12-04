@@ -1,6 +1,6 @@
 # Mods visuales para Mortal Kombat X (PC, Steam)
 
-Once mods **solo visuales** para Mortal Kombat X en PC. Cada carpeta trae su propio instalador (`.exe`) y su `LEEME.md` con las instrucciones.
+Doce mods **solo visuales** para Mortal Kombat X en PC. Cada carpeta trae su propio instalador (`.exe`) y su `LEEME.md` con las instrucciones.
 
 | Carpeta | Qué hace | Instalador |
 |---|---|---|
@@ -15,6 +15,7 @@ Once mods **solo visuales** para Mortal Kombat X en PC. Cada carpeta trae su pro
 | [`09-Reptile-Poderes-Rojos`](09-Reptile-Poderes-Rojos) | Ácido y escupitajo de Reptile en rojo-naranja brillante, pantalla de Basilisk roja y baba roja en intro y victoria | `Instalar Reptile Poderes Rojos.exe` |
 | [`10-Leatherface-The-Void-3D`](10-Leatherface-The-Void-3D) | Los tres trajes de Leatherface con un modelo nuevo de The Void (abrigo largo, cara negra), con motosierra y martillo negros | `Instalar Leatherface The Void 3D.exe` |
 | [`11-Kung-Lao-Repintado`](11-Kung-Lao-Repintado) | El traje Retornado de Kung Lao repintado en azul oscuro, oro y turquesa, inspirado en «Justo a tiempo» de MK11 y pintado desde cero | `Instalar Kung Lao Repintado.exe` |
+| [`12-Mileena-Vendas`](12-Mileena-Vendas) | El traje clásico de Mileena convertido en un traje de vendas como el de MK9, sin máscara y descalza; muy revelador, sin desnudo | `Instalar Mileena Vendas.exe` |
 
 > **Dios del Fuego y Tatuajes (Liu Kang) usan el mismo traje.** Son mods distintos, pero solo puede haber uno instalado a la vez. Si instalas uno con el otro puesto, el instalador te pregunta antes de reemplazarlo, y quitar uno no quita el otro. Liu Kang The Void usa otros trajes y puede estar instalado a la vez que cualquiera de los dos.
 >
@@ -71,7 +72,7 @@ Los parches se hicieron contra los archivos de la versión de Steam con fecha **
 
 ## Qué no incluye
 
-Fatalities, retratos, pantallas de carga y efectos globales no se tocaron salvo que el `LEEME` de cada mod diga lo contrario. Los mods cambian texturas y ajustes de materiales; el de Jax además oculta piezas del modelo (bolsillos del cinturón y un lazo de las botas) en su versión con tenis, el de Shinnok Corrupto reemplaza el modelo 3D del traje por el del jefe, el mod 10 reemplaza el de Leatherface por un modelo nuevo, y el de Reptile cambia los colores de efectos de partículas y de la pantalla de Basilisk.
+Fatalities, retratos, pantallas de carga y efectos globales no se tocaron salvo que el `LEEME` de cada mod diga lo contrario. Los mods cambian texturas y ajustes de materiales; el de Jax además oculta piezas del modelo (bolsillos del cinturón y un lazo de las botas) en su versión con tenis, el de Shinnok Corrupto reemplaza el modelo 3D del traje por el del jefe, el mod 10 reemplaza el de Leatherface por un modelo nuevo, el 12 cambia la forma del traje clásico de Mileena (quita máscara, ropa y botas y añade vendas), y el de Reptile cambia los colores de efectos de partículas y de la pantalla de Basilisk.
 
 ## Aviso legal
 
@@ -93,6 +94,7 @@ Los instaladores no incluyen archivos completos del juego: solo diferencias que 
 09-Reptile-Poderes-Rojos/               instalador + LEEME.md
 10-Leatherface-The-Void-3D/             instalador + LEEME.md + imagenes/
 11-Kung-Lao-Repintado/                  instalador + LEEME.md + imagenes/
+12-Mileena-Vendas/                      instalador + LEEME.md + imagenes/
 src/Instalador.cs                       código del instalador (igual para todos)
 src/construir.py                        script que genera los parches y compila (rutas de ejemplo)
 src/probar_todos.py                     pruebas de los instaladores con carpetas de juego falsas

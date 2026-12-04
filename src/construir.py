@@ -120,6 +120,14 @@ MODS = [
          original=back("KungLao_Inspirado", "original"),
          files={"CHAR_KungLao_C.xxx": "Traje Retornado de Kung Lao"},
          variantes=[("1", "Kung Lao repintado", back("KungLao_Inspirado", "modificado"))]),
+    # malla y pintura propias sobre el traje clásico; el diseño está calcado a ojo del traje de vendas de MK9
+    dict(slug="12-Mileena-Vendas", exe="Instalar Mileena Vendas.exe", mod="Mileena_Vendas",
+         corto="Mileena Vendas",
+         titulo="MOD MILEENA VENDAS (traje clásico)  -  Mortal Kombat X (PC)",
+         subtitulo="El traje clásico de Mileena convertido en un traje de vendas como el de MK9, sin máscara.",
+         original=back("Mileena_Vendas", "original"),
+         files={"CHAR_Mileena_M.xxx": "Traje clásico de Mileena"},
+         variantes=[("1", "Traje de vendas", back("Mileena_Vendas", "modificado"))]),
 ]
 
 
