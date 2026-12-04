@@ -1,5 +1,5 @@
 f352b76d7d0b5c1786f022210a240db77ba47e7cfc5585760bdd8c2b11fa7ebe *01-Raiden-Rayos-Rojos/Instalar Raiden Rayos Rojos.exe
-137381644de3eff4068937f2c75f90756f06bf162825052e4d88114383114e4e *02-Leatherface-The-Void/Instalar Leatherface The Void.exe
+37cce52eafd79d27e2a71631de469a61bc1f0748c5d3e0fcce804175160b8294 *02-Leatherface-The-Void/Instalar Leatherface The Void.exe
 15e505163c2d6534f9230e469964095d735efce9c1191431015225a88039c85e *03-Liu-Kang-Dios-del-Fuego/Instalar Liu Kang Dios del Fuego.exe
 d4475457bd80e25abca08e042025701781c40d5e7ce26bb50159a0e7b9e394d0 *04-Liu-Kang-Tatuajes/Instalar Liu Kang Tatuajes.exe
 5832c70dfe34c8f6036d7fd87d4072dad482274042bf2c2d29f2fd7d3838d35d *05-Jax-MK3-Tatuajes-y-Tenis/Instalar Jax MK3.exe
@@ -7,7 +7,7 @@ fe4bc1216888bedbbde937d85f3584721c9f531b8f2705a8a17715a52339ff9c *06-Liu-Kang-Th
 16b8ccbcfc0d4cd9a4efb2e7aca4574d0a85dbc98786a174405f1107f831f5bb *07-Liu-Kang-Traje-Azul-y-Proyectiles/Instalar Liu Kang Azul.exe
 498ae2e191e1323751409bb57cd94d86b3270e4317eaed00e707f08c19e9be4f *08-Shinnok-Corrupto/Instalar Shinnok Corrupto.exe
 8b340bba3002334c8a7cacdacc9e90f8415423effa6e96cd271a56171323b787 *09-Reptile-Poderes-Rojos/Instalar Reptile Poderes Rojos.exe
-689e9f9c83480b90346cbedf2e706904167c1567f816c203501ee0e99c35ef32 *10-Leatherface-The-Void-3D/Instalar Leatherface The Void 3D.exe
+7b96ea6e2b58313d9f5d67ab71aabc41ac747ac95fb378ad0a5571ab9133fbc0 *10-Leatherface-The-Void-3D/Instalar Leatherface The Void 3D.exe
 717517ea0f9d669da037ca441a81bd9c6e529b504f727f30593b53399cd7b2aa *11-Kung-Lao-Repintado/Instalar Kung Lao Repintado.exe
 6182dfa912e274738653b2f95a06431205d614377f257b587f1d772f1cdba9d5 *12-Mileena-Vendas/Instalar Mileena Vendas.exe
 7c4fe49f77c4df6b0c5e677e59d52a48d3f3b717caccfe0666c7d1b2eed9c945 *13-Scorpion-Calavera/Instalar Scorpion Calavera.exe

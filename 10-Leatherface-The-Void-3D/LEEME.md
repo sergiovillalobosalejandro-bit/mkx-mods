@@ -23,6 +23,10 @@ Los tres trajes de Leatherface reemplazados por un modelo nuevo de The Void, en 
 - Piezas de desmembramiento, retratos, pantallas de carga y efectos.
 - Daño, movimientos y combos.
 
+## Actualización: armas en la pantalla de selección
+
+La pantalla de selección usa su propia copia de la motosierra y el martillo, que antes seguía con sus colores originales. Ahora también queda en negro. Si ya tenías el mod, descarga el instalador nuevo, cierra el juego y elige otra vez la opción `1`.
+
 ## Cómo instalar
 
 1. Cierra Mortal Kombat X por completo.
@@ -38,7 +42,7 @@ Los dos usan los mismos archivos, así que solo puede haber uno. Este instalador
 
 Cierra el juego, abre el instalador, escribe `2` y pulsa Enter. Espera `LISTO: originales restaurados`. La opción `3` muestra el estado de cada archivo.
 
-## Archivos que modifica (7, todos en `MK10\Asset`)
+## Archivos que modifica (8, todos en `MK10\Asset`)
 
 ```
 CHAR_LeatherFace_A.xxx                  traje Killer
@@ -48,6 +52,7 @@ Char_LeatherFace_C_ScriptAssets.xxx     armas Butcher
 CHAR_LeatherFace_B.xxx                  traje Pretty Lady
 Char_LeatherFace_B_ScriptAssets.xxx     armas Pretty Lady
 TRAIT_LeatherFace3_ScriptAssets.xxx     sierra de su variación
+UI_PS_LEATHERFACE_SCRIPTASSETS.xxx      armas en la pantalla de selección
 ```
 
 ## Protecciones
