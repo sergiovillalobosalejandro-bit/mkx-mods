@@ -128,6 +128,14 @@ MODS = [
          original=back("Mileena_Vendas", "original"),
          files={"CHAR_Mileena_M.xxx": "Traje clásico de Mileena"},
          variantes=[("1", "Traje de vendas", back("Mileena_Vendas", "modificado"))]),
+    # solo apariencia: cambia el traje (.xxx); el guion de combate queda original, sin fuego
+    dict(slug="13-Scorpion-Calavera", exe="Instalar Scorpion Calavera.exe", mod="Scorpion_Calavera",
+         corto="Scorpion Calavera",
+         titulo="MOD SCORPION CALAVERA (traje de torneo)  -  Mortal Kombat X (PC)",
+         subtitulo="La cabeza de Scorpion convertida en una calavera de hueso claro, sin fuego.",
+         original=back("Scorpion_Calavera", "original"),
+         files={"CHAR_Scorpion_N.xxx": "Traje de torneo de Scorpion"},
+         variantes=[("1", "Calavera de hueso claro", back("Scorpion_Calavera", "modificado_clasico"))]),
 ]
 
 

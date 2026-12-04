@@ -10,3 +10,4 @@ fe4bc1216888bedbbde937d85f3584721c9f531b8f2705a8a17715a52339ff9c *06-Liu-Kang-Th
 689e9f9c83480b90346cbedf2e706904167c1567f816c203501ee0e99c35ef32 *10-Leatherface-The-Void-3D/Instalar Leatherface The Void 3D.exe
 717517ea0f9d669da037ca441a81bd9c6e529b504f727f30593b53399cd7b2aa *11-Kung-Lao-Repintado/Instalar Kung Lao Repintado.exe
 6182dfa912e274738653b2f95a06431205d614377f257b587f1d772f1cdba9d5 *12-Mileena-Vendas/Instalar Mileena Vendas.exe
+7c4fe49f77c4df6b0c5e677e59d52a48d3f3b717caccfe0666c7d1b2eed9c945 *13-Scorpion-Calavera/Instalar Scorpion Calavera.exe
